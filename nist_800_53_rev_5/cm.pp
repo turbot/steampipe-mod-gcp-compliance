@@ -14,8 +14,8 @@ benchmark "nist_800_53_rev_5_cm" {
 }
 
 benchmark "nist_800_53_rev_5_cm_1" {
-  title       = "Configuration Management Policy and Procedures (CM-1)"
-  description = "TDevelops, documents, and disseminates to Assignment: organization-defined personnel or roles: a configuration management policy that addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and Procedures to facilitate the implementation of the configuration management policy and associated configuration management controls; and reviews and updates the current: configuration management policy Assignment: organization-defined frequency; and configuration management procedures Assignment: organization-defined frequency."
+  title       = "Policy and Procedures (CM-1)"
+  description = "Develops, documents, and disseminates to Assignment: organization-defined personnel or roles: a configuration management policy that addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and Procedures to facilitate the implementation of the configuration management policy and associated configuration management controls; and reviews and updates the current: configuration management policy Assignment: organization-defined frequency; and configuration management procedures Assignment: organization-defined frequency."
   children = [
     control.sql_instance_sql_3625_trace_database_flag_on,
     control.sql_instance_sql_user_connections_database_flag_configured,

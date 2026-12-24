@@ -8,7 +8,7 @@ benchmark "nist_csf_v2_de" {
 }
 
 benchmark "nist_csf_v2_de_ae" {
-  title       = "Anomalies and Events (DE.AE)"
+  title       = "Adverse Event Analysis (DE.AE)"
   description = "Anomalies, indicators of compromise, and other potentially adverse events are analyzed to characterize the events and detect cybersecurity incidents."
   children = [
     benchmark.nist_csf_v2_de_ae_02,
