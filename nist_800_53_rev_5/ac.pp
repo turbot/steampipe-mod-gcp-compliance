@@ -24,8 +24,8 @@ benchmark "nist_800_53_rev_5_ac_2" {
 }
 
 benchmark "nist_800_53_rev_5_ac_3" {
-  title       = "Account Management (AC-3)"
-  description = "Manage system accounts, group memberships, privileges, workflow, notifications, deactivations, and authorizations."
+  title       = "Access Enforcement (AC-3)"
+  description = "Enforce approved authorizations for logical access to information and system resources in accordance with applicable access control policies."
   children = [
     control.compute_instance_with_no_public_ip_addresses,
     control.iam_user_not_assigned_service_account_user_role_project_level,

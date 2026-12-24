@@ -24,7 +24,7 @@ benchmark "nist_800_53_rev_5_sa_3" {
 }
 
 benchmark "nist_800_53_rev_5_sa_8" {
-  title       = "Security Engineering Principles (SA-8)"
+  title       = "Security and Privacy Engineering Principles (SA-8)"
   description = "The organization applies information system security engineering principles in the specification, design, development, implementation, and modification of the information system."
   children = [
     control.iam_api_key_age_90,
